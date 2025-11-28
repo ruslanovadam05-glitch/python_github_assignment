@@ -23,6 +23,7 @@ def main():
 
     # Task 3 - calculation
     weekly_hours = hours * 7
+    print(f"You are on track to study {weekly_hours:.1f} hours this week.")
 
     # Task 4 - formatted output
     print(f"You are on track to study {weekly_hours:.1f} hours this week based on {hours:.2f} hours today.")
