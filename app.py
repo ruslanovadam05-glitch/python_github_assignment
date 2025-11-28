@@ -23,12 +23,11 @@ def main():
 
     # Task 3 - calculation
     weekly_hours = hours * 7
-    print(f"You are on track to study {weekly_hours:.1f} hours this week.")
 
-    # Task 4 - formatted output
+    # Task 4 - formatted output (single clear message)
     print(f"You are on track to study {weekly_hours:.1f} hours this week based on {hours:.2f} hours today.")
 
-    # Extra messages (optional)
+    # Optional encouragement message
     if weekly_hours >= 35:
         print("Great job — you're studying a lot! Keep balance in mind.")
     elif weekly_hours >= 14:
